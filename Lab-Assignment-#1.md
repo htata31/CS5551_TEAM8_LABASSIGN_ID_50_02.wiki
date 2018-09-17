@@ -1,1 +1,1 @@
-# # Submitted by
+# Submitted by
