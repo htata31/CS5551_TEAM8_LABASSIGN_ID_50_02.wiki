@@ -48,7 +48,7 @@ Create the Web application usingangular JS and bootstrap framework having:
 
 1) **Created source and destination folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository**
 
-2) Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
+2) **Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart**
 
 3) **Created 3 milestones and 8 issues in Zen Hub**
 
