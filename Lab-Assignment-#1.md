@@ -1,6 +1,6 @@
-## **Submitted by**
+## Submitted by
 
-**Member 1: Saran Akkiraju **
+**Member 1: Saran Akkiraju**
 
 **Class ID: 2**
 
