@@ -55,10 +55,10 @@ Create the Web application usingangular JS and bootstrap framework having:
 ### **Burn-down chart for each increment**
 
 **Increment 1**
-
+![Increment1](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Increment1.PNG)
 
 **Increment 2**
-
+![Increment2](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Increment2.PNG)
 
 **Increment 3**
 
