@@ -22,3 +22,6 @@ Create the Web application usingangular JS and bootstrap framework having:
 4. Quality Check wit6.h JSLint
 5. 3 Iteration Plan in Zenhub
 6. Draw the class diagram for school library system
+
+
+## 6. Class diagram for school library system
