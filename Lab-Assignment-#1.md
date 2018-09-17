@@ -46,13 +46,13 @@ Create the Web application usingangular JS and bootstrap framework having:
 
 ## **Work Collaboration** :
 
-1) Created source and destination folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository
+1) **Created source and destination folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository**
 
 2) Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
 
-3) Created 3 milestones and 8 issues in Zen Hub
+3) **Created 3 milestones and 8 issues in Zen Hub**
 
-### Below images show the burn-down chart for each increment
+### **Burn-down chart for each increment**
 
 **Increment 1**
 
@@ -63,15 +63,15 @@ Create the Web application usingangular JS and bootstrap framework having:
 **Increment 3**
 
 
-### Below images show the issues closed in three increments
+### Issues closed in three increments
 
-4) Contribution chart for lab assignment 1
+4) **Contribution chart for lab assignment 1**
 
 contribution by
 
-Saran : AboutUs page, Login Page, Number API implementation, Class Diagram
+**Saran** : AboutUs page, Login Page, Number API implementation, Class Diagram
 
-Harish : Contact Page, Outh2 implementation, Google Knowledge Graph Search API implementation, Html5 local storage
+**Harish** : Contact Page, Outh2 implementation, Google Knowledge Graph Search API implementation, Html5 local storage
 
 ## References:
 https://www.w3schools.com/
