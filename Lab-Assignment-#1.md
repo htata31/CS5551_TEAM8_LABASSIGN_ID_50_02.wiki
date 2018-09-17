@@ -45,13 +45,26 @@ Create the Web application usingangular JS and bootstrap framework having:
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
 
 ## **Work Collaboration** :
-Created source and destination ********folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository
 
-Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
+1) Created source and destination folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository
 
-3) Created 3 milestones and 6 issues in Zen Hub
+2) Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
 
-Below images show the burndown chart for each increment
+3) Created 3 milestones and 8 issues in Zen Hub
+
+### Below images show the burn-down chart for each increment
+
+**Increment 1**
+
+
+**Increment 2**
+
+
+**Increment 3**
+
+
+### Below images show the issues closed in three increments
+
 
 ## References:
 https://www.w3schools.com/
