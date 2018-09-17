@@ -65,6 +65,13 @@ Create the Web application usingangular JS and bootstrap framework having:
 
 ### Below images show the issues closed in three increments
 
+4) Contribution chart for lab assignment 1
+
+contribution by
+
+Saran : AboutUs page, Login Page, Number API implementation, Class Diagram
+
+Harish : Contact Page, Outh2 implementation, Google Knowledge Graph Search API implementation, Html5 local storage
 
 ## References:
 https://www.w3schools.com/
