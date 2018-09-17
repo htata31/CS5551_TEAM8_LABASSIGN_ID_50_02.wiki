@@ -24,22 +24,22 @@ Create the Web application usingangular JS and bootstrap framework having:
 6. Draw the class diagram for school library system
 
 ## Technologies used:
-**1. Html5**
-**2. CSS3**
-**3. JavaScript**
-**4. AngularJS**
-**5. BootStrap**
-**6. Jquery**
+1. Html5
+2. CSS3
+3. JavaScript
+4. AngularJS
+5. BootStrap
+6. Jquery
 
 ## APIs Used:
-**1. Google Knowledge Graph Search API**
-**2. Number API**
+1. Google Knowledge Graph Search API
+2. Number API
 
 ## Tools Used:
-**1. Creately**
-**2. WebStorm**
-**3. JSLint**
-**4. Zenhub**
+1. Creately
+2. WebStorm
+3. JSLint
+4. Zenhub
 
 ## 6. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
