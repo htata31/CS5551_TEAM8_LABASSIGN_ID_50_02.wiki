@@ -14,11 +14,11 @@
 
 Create the Web application usingangular JS and bootstrap framework having:
 
-1.Login and Register Pages
-  a)OAuth Login & Registration
-  b)HTML5 Local storage
-2.Mashup Home page with web services
-3.About and Contact Pages
-4.Quality Check with JSLint
-5.3 Iteration Plan in Zenhub
-6.Draw the class diagram for school library system
+1. Login and Register Pages
+   a)OAuth Login & Registration
+   b)HT2ML5 Local storage
+2. Mashup Home page with web services
+3. About and Contact Pa5.ges
+4. Quality Check wit6.h JSLint
+5. 3 Iteration Plan in Zenhub
+6. Draw the class diagram for school library system
