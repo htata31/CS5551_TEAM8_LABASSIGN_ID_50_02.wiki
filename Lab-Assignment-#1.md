@@ -44,6 +44,15 @@ Create the Web application usingangular JS and bootstrap framework having:
 ## 6. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
 
+## **Work Collaboration** :
+Created source and destination ********folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository
+
+Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
+
+3) Created 3 milestones and 6 issues in Zen Hub
+
+Below images show the burndown chart for each increment
+
 ## References:
 https://www.w3schools.com/
 https://developers.google.com/api-client-library/javascript/features/authentication
