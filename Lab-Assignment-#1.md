@@ -43,3 +43,9 @@ Create the Web application usingangular JS and bootstrap framework having:
 
 ## 6. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
+
+## References:
+https://www.w3schools.com/
+https://developers.google.com/api-client-library/javascript/features/authentication
+https://developers.google.com/knowledge-graph/
+http://numbersapi.com/#42
