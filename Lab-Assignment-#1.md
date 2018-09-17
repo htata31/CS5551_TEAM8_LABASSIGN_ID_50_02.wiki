@@ -9,3 +9,16 @@
 **Class ID: 50**
 
 **Team 8-1**
+
+# Objectives:
+
+Create the Web application usingangular JS and bootstrap framework having:
+
+1.Login and Register Pages
+  a)OAuth Login & Registration
+  b)HTML5 Local storage
+2.Mashup Home page with web services
+3.About and Contact Pages
+4.Quality Check with JSLint
+5.3 Iteration Plan in Zenhub
+6.Draw the class diagram for school library system
