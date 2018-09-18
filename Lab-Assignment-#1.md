@@ -72,6 +72,39 @@ API Key is Stored here.
 The code above has logic OAuth 2.0 service to work.It has angularJS Module LoginAPP, loginAppcontroller and a function,it takes client id, cookie policy without which google will not let you sign in.Once the login happens successfully
 details like username from the Google Account is fetched and updated to Home page to show welcome page.We set approval prompt to false so we don't escape security concerns which will stop us from signing in.  
 
+## 2. Mashup Home page with web services
+
+![Homepage](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/HomePagewithLogout.PNG)
+
+![Logout](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/HomePagewithLogoutCode.PNG)
+
+The Code Above has logic for Logout div element and upon pressing Logout it is redirecting to Login page, we are also reading the Username sent from the login page, so it can be displayed here.
+
+**Google Knowledge Graph Search API**
+![GoogleAPI](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Google%20Knowledge%20Graph%20Search%20API.PNG)
+
+![GoogleAPI Front End](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Google%20Knowledge%20Graph%20Search%20APIFront_end.PNG)
+
+The code above has logic for displaying results of Google Knowledge Graph Search API, it displays description about the text searched, image of the item and WIKI link.We have Search bar for entering the search item.Result is fetched after we press the Show Results button.
+
+![ApI Back end](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Google%20Knowledge%20Graph%20Search%20APIBack_end.PNG)
+
+The code above has controller logic and function call to API with Key, which then fetches all the relevant details like
+description, heading, WIKI Link, Image of the item
+
+**NumberAPI**
+![Number](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnap.PNG)
+
+![NumberFront]
+(https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapFront.PNG)
+The code above has div element of how to show the results of API, we have two text fields where user enters 
+the number and the type that he is interested in.
+
+![NumberBack]
+(https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapBack.PNG)
+This code has a function which results the fun fact of the number and its type.
+
+ 
 ## 5. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
 
