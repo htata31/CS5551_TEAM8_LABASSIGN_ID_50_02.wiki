@@ -114,6 +114,10 @@ local storage
 
 ![Contact Page](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/ContactUScode.PNG)
 The code above has details like name, email ID an Class ID.
+
+## 4. 3 Iteration Plan in Zenhub
+
+![Plan](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Milestones.PNG)
  
 ## 5. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
@@ -135,11 +139,13 @@ The code above has details like name, email ID an Class ID.
 ![Increment2](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Increment2.PNG)
 
 **Increment 3**
-
+![Increment3](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Increment3.PNG)
 
 ### Issues closed in three increments
+![issues](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Issues.PNG)
 
 4) **Contribution chart for lab assignment 1**
+![Contribution](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Contributions.PNG)
 
 contribution by
 
