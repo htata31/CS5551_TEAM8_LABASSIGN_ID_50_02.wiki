@@ -66,10 +66,13 @@ The code above has back end logic for Sign up form, we are fetching the details 
 
  ### **OAuth 2.0**
 ![Oauth_key](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Oauth_key.PNG)
+
 API Key is Stored here.
 
 ![Oauth](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Oauth_code1.PNG)
-The code above has logic OAuth 2.0 service to work.
+The code above has logic OAuth 2.0 service to work.It has angularJS Module LoginAPP, loginAppcontroller where we update 
+username and email of the user.The function for successful login takes client id,and once the login happens successfully
+details like username from the Google Account is fetched and updated to Home page to show welcome page.  
 
 ## 6. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
