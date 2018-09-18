@@ -102,6 +102,18 @@ the number and the type that he is interested in.
 ![back end](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapBack.PNG)
 This code has a function which results the fun fact of the number and its type.
 
+## 3. About and Contact Pages
+![About Us](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/AboutUSSnap.PNG)
+
+![Code](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/AboutUscode.PNG)
+
+The code above has list of things that we are doing in this lab assignment like mashup page, OAuth 2.0 Authentication,
+local storage
+
+![Contact](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/ContactUS.PNG)
+
+![Contact Page](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/ContactUScode.PNG)
+The code above has details like name, email ID an Class ID.
  
 ## 5. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
