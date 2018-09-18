@@ -19,9 +19,8 @@ Create the Web application usingangular JS and bootstrap framework having:
      b)HTML5 Local storage
 2. Mashup Home page with web services
 3. About and Contact Pages
-4. Quality Check with JSLint
-5. 3 Iteration Plan in Zenhub
-6. Draw the class diagram for school library system
+4. 3 Iteration Plan in Zenhub
+5. Draw the class diagram for school library system
 
 ## Technologies used:
 1. Html5
