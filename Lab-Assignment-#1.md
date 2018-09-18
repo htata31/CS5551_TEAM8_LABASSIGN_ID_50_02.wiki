@@ -41,32 +41,39 @@ Create the Web application usingangular JS and bootstrap framework having:
 3. JSLint
 4. Zenhub
 
-## 6. Class diagram for school library system
-![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
-
 ## 1. Login and Register Page:
 ![Login Page](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/loginsnap.PNG)
 
 ![Login_Front_End](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Logincode.PNG)
 
-The above code has all the front end logic for the LoginPage, a text field for username and password, buttons for signin
+The code above has all the front end logic for the LoginPage, a text field for username and password, buttons for signin
 and signup and a link for forgot password.
 
 ![Login_Back_End](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/LoginBackend.PNG)
 
-The above code has back end logic for login, where in we are taking username and password from user and fetching the same from **Local Storage** and after evaluating the credentials, upon successful login user is prompted to home page or else an alert is popped up.
+The code above has back end logic for login, where in we are taking username and password from user and fetching the same from **Local Storage** and after evaluating the credentials, upon successful login user is prompted to home page or else an alert is popped up.
 
 ![Sign_UpSnap](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/SignupSnap.PNG)
 
 ![Sign_Up_Front_End](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/SignUpCode.PNG)
 
-The above code is responsible for front end logic of Signup Form, where in we have text fields for Username, Email Id, 
+The code above is responsible for front end logic of Signup Form, where in we have text fields for Username, Email Id, 
 password, Re-confirmation of password, Security question for new password, Policies to be agreed by user,and a button for signup.
 
 ![Sign_up_Back_end](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/SignUpBackendCode.PNG)
 
-The above code has back end logic for Sign up form, we are fetching the details entered by user and storing them in **Local Storage**. After some validations a user can will be signed up successfully.
- 
+The code above has back end logic for Sign up form, we are fetching the details entered by user and storing them in **Local Storage**. After some validations a user can will be signed up successfully.
+
+ ### **OAuth 2.0**
+![Oauth_key](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Oauth_key.PNG)
+API Key is Stored here.
+
+![Oauth](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/Oauth_code1.PNG)
+The code above has logic OAuth 2.0 service to work.
+
+## 6. Class diagram for school library system
+![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
+
 # **Work Collaboration** :
 
 1) **Created source and destination folders under "CS5551_TEAM8_LABASSIGN_ID_50_02" repository**
