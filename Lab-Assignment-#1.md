@@ -95,13 +95,11 @@ description, heading, WIKI Link, Image of the item
 **NumberAPI**
 ![Number](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnap.PNG)
 
-![NumberFront]
-(https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapFront.PNG)
+![Number Front](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapFront.PNG)
 The code above has div element of how to show the results of API, we have two text fields where user enters 
 the number and the type that he is interested in.
 
-![NumberBack]
-(https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapBack.PNG)
+![back end](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/NumberAPIsnapBack.PNG)
 This code has a function which results the fun fact of the number and its type.
 
  
