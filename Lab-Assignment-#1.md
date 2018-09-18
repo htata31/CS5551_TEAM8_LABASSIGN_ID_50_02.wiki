@@ -72,7 +72,7 @@ API Key is Stored here.
 The code above has logic OAuth 2.0 service to work.It has angularJS Module LoginAPP, loginAppcontroller and a function,it takes client id, cookie policy without which google will not let you sign in.Once the login happens successfully
 details like username from the Google Account is fetched and updated to Home page to show welcome page.We set approval prompt to false so we don't escape security concerns which will stop us from signing in.  
 
-## 6. Class diagram for school library system
+## 5. Class diagram for school library system
 ![Class Diagram](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab1/Documentation/School%20Library%20System.jpg)
 
 # **Work Collaboration** :
