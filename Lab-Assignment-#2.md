@@ -16,3 +16,28 @@
 * Login and Registration Activities.Use any of the cloud services like Firebase
 * Home Activity:Use any Machine Learning API 
 * Features:Use any of the smart phone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
+
+## Manifest file
+![Manifest](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Manifest.PNG)
+
+## Login and Registration using Firebase
+
+**Registration**
+![Register](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Screenshot_2018-10-12-13-22-11-935_com.example.praneeth.firebaseauthapp.png)
+
+![Reg1](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Register1.PNG)
+
+![Reg2](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Register2.PNG)
+
+![Reg3](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Register3.PNG)
+
+**Login**
+![Login](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Screenshot_2018-10-12-13-22-16-052_com.example.praneeth.firebaseauthapp.png)
+
+![Log1](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Login1.PNG)
+
+![Log2](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Login2.PNG)
+
+**Firebase Storage**
+
+![Firebase](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/FirebaseStorage.PNG)
