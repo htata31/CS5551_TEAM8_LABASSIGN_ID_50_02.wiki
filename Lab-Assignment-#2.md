@@ -16,6 +16,10 @@
 * Login and Registration Activities.Use any of the cloud services like Firebase
 * Home Activity:Use any Machine Learning API 
 * Features:Use any of the smart phone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
+2. Create an ionic application having
+* A Main page: The Page should be Mashup of at least Two Web Services.
+* Testing: Write at least 3-unit test cases related to your application
+* Plugin Use at least one Cordova plugin related to your project 
 
 ## Manifest file
 ![Manifest](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Manifest.PNG)
