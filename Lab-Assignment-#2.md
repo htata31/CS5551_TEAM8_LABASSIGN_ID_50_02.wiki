@@ -42,7 +42,7 @@
 
 ![Firebase](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/FirebaseStorage.PNG)
 
-## 2.Home Activity 
+## 2.Home Activity with Mic Feature
 ![Home](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Screenshot_2018-10-12-13-22-45-507_com.example.praneeth.firebaseauthapp.png)
 
 ![Home2](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Android_Documentation/Screenshot_2018-10-12-13-22-49-085_com.google.android.googlequicksearchbox.png)
