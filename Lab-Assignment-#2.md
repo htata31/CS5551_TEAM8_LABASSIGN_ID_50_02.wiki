@@ -76,7 +76,7 @@ The code above has getSpeechInput(), it creates a new Intent to Recognize speech
 
 It also has function to analyzeText(), which takes Output of getSpeechInput() as input and does sentimental analysis upon it as positive and negative.The input is passed to machine learning API which does sentiment analysis.The data from API is in JSON form.The output from the API is stored into two textviews.
 
-**Ionic MashupPage**
+##**Ionic MashupPage**
 ## Login Page and Registration Page
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Login%20Page.jpg)
@@ -95,21 +95,24 @@ Below are the code snippets of login and register page
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Register_code.png)
 
-#Home Page
+##Home Page
+
 This page consists of the details of the Mashup Application i.e. what are the features available in this application.
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Home%20Page.jpg)
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Home_html.PNG)
 
-#Mashup Page-Walmart Search, Dishes List and Barcode Scanner
+##Mashup Page-Walmart Search, Dishes List and Barcode Scanner
+
 In this Mashup Page you will be seeing a search bar .Where you have to search a food item .This will show you the price details,description,stock availability and it will show the top 7 dishes of the food item which is searched in the searchbar . It consists of a extra feature which is Barcode scanner which scans and shows the data in an alert which is present in barcode. This feature is used with the help of Barcode Scanner cordova plugin .
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Seach%20Page.jpg)
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Searched%20Item.jpg)
 
-# BARCODE INFO
+## BARCODE INFO
+
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Barcode%20Info.jpg)
 
 Here is the code snippets of following output
@@ -120,7 +123,8 @@ Here is the code snippets of following output
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/BarCode_logic.PNG)
 
-#Unit Test Cases
+##Unit Test Cases
+
 The unit test cases are tested with the help of karma and jasmine.Here are the following test cases and output.
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/UnitTest.PNG)
@@ -128,3 +132,30 @@ The unit test cases are tested with the help of karma and jasmine.Here are the f
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Karma_config.PNG)
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Karma_Result.PNG)
+
+##Work Collaboration:
+
+##Burn-down chart for each increment
+
+![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Lab2_Increment1.PNG)
+
+![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Lab2_Increment2.PNG)
+
+![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Lab2_Increment3.PNG)
+
+##Issues closed in three increments
+
+![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Issues.PNG)
+
+##Contribution chart
+
+![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Contributions.PNG)
+
+Saran : Android Project
+
+Harish : Ionic Mashup Page
+
+## References:
+https://developer.walmartlabs.com/io-docs
+
+
