@@ -76,7 +76,7 @@ The code above has getSpeechInput(), it creates a new Intent to Recognize speech
 
 It also has function to analyzeText(), which takes Output of getSpeechInput() as input and does sentimental analysis upon it as positive and negative.The input is passed to machine learning API which does sentiment analysis.The data from API is in JSON form.The output from the API is stored into two textviews.
 
-## **Ionic MashupPage**
+****Ionic MashupPage****
 ## Login Page and Registration Page
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Login%20Page.jpg)
@@ -133,7 +133,7 @@ The unit test cases are tested with the help of karma and jasmine.Here are the f
 
 ![](https://github.com/htata31/CS5551_TEAM8_LABASSIGN_ID_50_02/blob/master/Lab2/Ionic_Documentation/Karma_Result.PNG)
 
-## Work Collaboration:
+**** Work Collaboration:****
 
 ## Burn-down chart for each increment
 
